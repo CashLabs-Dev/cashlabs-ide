@@ -9,7 +9,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 
-[🌐 Main Site](https://cashlabs.io) • [💻 IDE](https://ide.cashlabs.io) • [🔄 Flow Builder](https://flow.cashlabs.io)
+[🌐 Main Site](https://cashlabs.dev) • [💻 IDE](https://ide.cashlabs.dev) • [🔄 Flow Builder](https://flow.cashlabs.dev)
 
 </div>
 
@@ -67,10 +67,10 @@ CashLabs is a **unified development platform** for the Bitcoin Cash blockchain e
 
 ## 🌐 Platform Components
 
-### 1. **Main Site** - [cashlabs.io](https://cashlabs.io)
+### 1. **Main Site** - [cashlabs.dev](https://cashlabs.dev)
 Landing page and project showcase
 
-### 2. **IDE** - [ide.cashlabs.io](https://ide.cashlabs.io)
+### 2. **IDE** - [ide.cashlabs.dev](https://ide.cashlabs.dev)
 Full-featured development environment with:
 - Code editor with syntax highlighting
 - Integrated terminal for build output
@@ -78,7 +78,7 @@ Full-featured development environment with:
 - Wallet integration
 - Artifact management
 
-### 3. **Flow Builder** - [flow.cashlabs.io](https://flow.cashlabs.io)
+### 3. **Flow Builder** - [flow.cashlabs.dev](https://flow.cashlabs.dev)
 Visual smart contract workflow designer
 
 ---
@@ -116,7 +116,7 @@ NEXT_PUBLIC_OPENROUTER_API_KEY=your_openrouter_api_key
 HF_API_KEY=your_huggingface_api_key
 
 # Compiler API
-NEXT_PUBLIC_COMPILER_API_URL=https://compiler.cashlabs.io
+NEXT_PUBLIC_COMPILER_API_URL=https://compiler.cashlabs.dev
 ```
 
 ### Run Development Server
@@ -255,9 +255,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact & Support
 
-- **Website:** [cashlabs.io](https://cashlabs.io)
-- **IDE:** [ide.cashlabs.io](https://ide.cashlabs.io)
-- **Flow Builder:** [flow.cashlabs.io](https://flow.cashlabs.io)
+- **Website:** [cashlabs.dev](https://cashlabs.dev)
+- **IDE:** [ide.cashlabs.dev](https://ide.cashlabs.dev)
+- **Flow Builder:** [flow.cashlabs.dev](https://flow.cashlabs.dev)
 - **Issues:** [GitHub Issues](https://github.com/cashlabs/cashlabs-ide/issues)
 
 ---
